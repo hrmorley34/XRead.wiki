@@ -1,3 +1,5 @@
 ## Xread
+
 Python Text Editor
-By poikNplop
+
+By hrmorley34
